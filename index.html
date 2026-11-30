@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-skj+k9jIjM7D7r33aAVZVwVJILkAdDC6brsIAU/qYgU='; style-src 'unsafe-inline'; font-src 'self'; connect-src https://ahpzkpglhrrhpwzvinkr.supabase.co; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uKr7SAGJ5h0ZniEqMUhYHOsZ9DG5BHvbZU5QnlwCAmA='; style-src 'unsafe-inline'; font-src 'self'; connect-src https://ahpzkpglhrrhpwzvinkr.supabase.co; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <!-- Link card: fixed and impersonal. The #fragment is not in an ordinary HTTP request, but a messaging app holds the whole URL; test its preview with a throwaway link. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gracious Grounds">
@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://andy.hpmworks.com/card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Gracious Grounds: waiting on you">
+<meta property="og:image:alt" content="Gracious Grounds: What's waiting on you">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" type="image/png" href="icon.png">
 <title>Gracious Grounds</title>
@@ -232,9 +232,45 @@ details[open] summary i{transform:rotate(-135deg);margin-top:4px}
 .asof{margin:0 0 10px;padding:8px 12px;border-radius:12px;background:var(--ink);color:var(--paper);display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:var(--s-0)}
 .asof button{appearance:none;border:0;border-radius:10px;background:var(--paper);color:var(--ink);font:650 var(--s-0) var(--text);padding:8px 12px;min-height:40px;cursor:pointer}
 .row .fl{display:block;font-size:var(--s-0);color:var(--graphite);margin-top:2px}
+.stands{margin:0 0 14px;padding:12px 14px;border-radius:14px;background:var(--paper);border:1px solid var(--rule)}
+.stands .doc{margin-bottom:6px}.stands ol{margin:0;padding-left:1.2em;font-size:var(--s-1);line-height:1.42}.stands li{margin-bottom:5px}
+.opts{margin:10px 20px 4px}.opt2{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.opt2 b{display:block;font-size:var(--s-1);margin-bottom:4px}.opt2 dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0;font-size:var(--s-0);line-height:1.4}
+.opt2 dt{color:var(--graphite);font-family:var(--doc);font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding-top:2px}.opt2 dd{margin:0}
+.room{margin:4px 20px 18px;padding:10px 12px;border-radius:12px;background:var(--paper);border:1px solid var(--rule)}
+.room .doc{margin-bottom:6px}.room p{margin:0 0 6px;font-size:var(--s-1);line-height:1.4}.room p span{color:var(--graphite);font-size:var(--s-0)}
 #viewer button{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:max(10px,env(safe-area-inset-right,0px));min-height:44px;min-width:88px;border:0;border-radius:12px;background:var(--paper);color:var(--ink);font:650 var(--s-2) var(--text)}
 .paper{cursor:pointer}
 .paper .ph{height:210px;display:grid;place-items:center;color:var(--graphite);font-size:var(--s-0);background:var(--paper)}
+body.big{--s-0:15px;--s-1:17px;--s-2:19px;--s-3:22px;--s-4:30px;--s-5:38px}
+body.big .choice{min-height:64px}
+.grp{margin:14px 20px 4px;display:grid;gap:12px}
+.mem{border:1px solid var(--rule);border-radius:14px;padding:12px 12px 4px}
+.mem.done{opacity:.8}
+.mem h2{margin:0;font:750 var(--s-4)/1.1 var(--display)}
+.mem .sub{margin:2px 0 4px;color:var(--graphite);font-size:var(--s-1);line-height:1.4}
+.mem .choices{margin:8px 0 8px}
+.mem .got{margin:8px 0 10px;font-weight:650;font-size:var(--s-2)}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.tools button{appearance:none;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:14px;font:650 var(--s-2) var(--text);min-height:56px;padding:8px 10px;cursor:pointer}
+.tools .called{grid-column:1/-1;margin:0;color:var(--graphite);font-size:var(--s-1)}
+.stops{margin:10px 20px 4px;padding:0;list-style:none;counter-reset:st}
+.stops li{counter-increment:st;position:relative;padding:8px 0 8px 40px;border-bottom:1px solid var(--rule);font-size:var(--s-2);line-height:1.4}
+.stops li::before{content:counter(st);position:absolute;left:0;top:8px;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--stamp-wash);color:var(--stamp);font:600 var(--s-1)/1 var(--doc)}
+.stops li b{display:block}
+.more{border:1px solid var(--rule);border-radius:14px;padding:4px 12px}
+.more summary{min-height:52px;display:flex;align-items:center;justify-content:space-between;font-weight:650;font-size:var(--s-2);cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more .sub{color:var(--graphite);font-size:var(--s-1);line-height:1.4;margin:0 0 10px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-bottom:12px}
+.chipb{appearance:none;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:12px;min-height:58px;padding:6px 4px;cursor:pointer;display:grid;gap:2px;text-align:center}
+.chipb b{font-size:var(--s-2)}.chipb small{font-size:var(--s-0);color:var(--graphite)}
+.chipb.picked{background:var(--ink);color:var(--paper)}.chipb.picked small{color:var(--paper);opacity:.8}
+.chipb.pending{outline:2px dashed var(--stamp)}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 20px 4px}
+.pics figure{margin:0;cursor:pointer}.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--paper)}
+.pics figcaption{font-size:var(--s-0);color:var(--graphite);margin-top:4px;line-height:1.35}
+.pics .ph{aspect-ratio:4/3;display:grid;place-items:center;border-radius:10px;background:var(--paper);color:var(--graphite);font-size:var(--s-0)}
 </style>
 </head>
 <body>
@@ -243,7 +279,7 @@ details[open] summary i{transform:rotate(-135deg);margin-top:4px}
 <div id="undo" aria-live="polite"><div class="bar"><div class="msg"></div><button type="button">Undo</button><i class="tick"></i></div></div>
 <div id="viewer" hidden><button type="button">Close</button><img alt=""></div>
 <script>
-window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/v1/rpc", publishableKey: "sb_publishable_HTbPKn1austJfZ2NMuNctw_9WoRF8f7", configured: true};
+window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/v1/rpc", publishableKey: "sb_publishable_HTbPKn1austJfZ2NMuNctw_9WoRF8f7", configured: true, site: "Gracious Grounds"};
 (() => {
   // The answer page, hosted form of the Transmittal direction.
   // The private link is a 43-character value after #t= . It never leaves the phone:
@@ -252,15 +288,19 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
   const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const LETTERS = "ABCDEFG", NUM = ["None","One","Two","Three","Four","Five","Six","Seven","Eight","Nine"];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let capability = "", tokenHash = "", cards = [], receipts = Object.create(null), notes = Object.create(null), fresh = null, pending = null;
+  let capability = "", tokenHash = "", cards = [], receipts = Object.create(null), notes = Object.create(null), room = [], intro = [], fresh = null, pending = null;
   const drafts = Object.create(null), noting = Object.create(null);
   let future = (() => { try { return sessionStorage.getItem("future") || ""; } catch (e) { return ""; } })();
   const setFuture = k => { future = k || ""; try { k ? sessionStorage.setItem("future", k) : sessionStorage.removeItem("future"); } catch (e) {} };
   const scen = () => (cards.find(c => c.scenario) || {}).scenario;
+  const shared = () => room.length > 0 || (intro.length > 0 && !V().solo);  // a page shared by a few people (a room); a one-person page sets view.solo
   const sending = Object.create(null);
   // Names come from the private data (card.view), never from these public files.
   const V = () => Object.assign({for: "", initials: "", owner: "us"}, (cards.find(c => c.view) || {}).view || {});
   const QUIETKEYS = ["call_me", "handled"];
+  // A card with "group" is shown inside its parent card (one tap each, saved as he goes); a "hidden" card carries a page-level tap.
+  const own_row = c => !c.group && !c.hidden;
+  const hideIds = () => cards.filter(c => !own_row(c)).map(c => c.id).concat(V().hide || []);
 
   const params = () => new URLSearchParams(location.hash.slice(1));
   // Inside the page, links carry only the matter. The private value lives in memory and this tab's sessionStorage.
@@ -291,7 +331,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
     cards = (snapshot.cards || []);
     receipts = Object.create(null);
     for (const r of (snapshot.receipts || [])) receipts[r.card_id] = {choice: r.choice, label: r.choice_label, at: r.received_at, title: r.title, topic: r.topic};
-    notes = Object.create(null);
+    notes = Object.create(null); room = snapshot.room || []; intro = snapshot.intro || [];
     for (const n of (snapshot.notes || [])) (notes[n.card_id] = notes[n.card_id] || []).push({body: n.body, at: n.received_at});
     // keep a body only for a card answered meanwhile; a card that vanished without a receipt was withdrawn
     for (const id in keepBodies) if (!cards.find(c => c.id === id) && receipts[id]) cards.push(keepBodies[id]);
@@ -300,7 +340,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
   const child = c => cards.find(x => x.after === c.id);
   const state = id => (pending && pending.cardId === id) ? {choice: pending.key, label: pending.label, pending: true}
     : sending[id] ? {choice: sending[id].key, label: sending[id].label, pending: true, sending: true} : receipts[id];
-  const isDone = c => { const a = state(c.id); if (!a || a.pending) return false; const k = child(c); if (!k || a.choice === "call_me" || a.choice === "handled") return true; const b = state(k.id); return !!b && !b.pending; };
+  const isDone = c => { if (c.members) return c.members.every(m => { const s = state(m); return s && !s.pending; }); const a = state(c.id); if (!a || a.pending) return false; const k = child(c); if (!k || a.choice === "call_me" || a.choice === "handled") return true; const b = state(k.id); return !!b && !b.pending; };
   function marked(text, mark){
     const p = h("span"); const i = mark ? text.indexOf(mark) : -1;
     if (i < 0) { p.textContent = text; return p; }
@@ -310,16 +350,19 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
 
   // ---------- the roof ----------
   function roof(app){
-    const top = cards.filter(c => !c.after || (receipts[c.after] && !card(c.after) && !QUIETKEYS.includes(receipts[c.after].choice)));
-    const done = Object.keys(receipts).filter(id => !card(id)).map(id => ({id, topic: receipts[id].topic, title: receipts[id].title, receiptOnly: true}));
+    const top = cards.filter(own_row).filter(c => !c.after || (receipts[c.after] && !card(c.after) && !QUIETKEYS.includes(receipts[c.after].choice)));
+    const done = Object.keys(receipts).filter(id => !card(id) && !hideIds().includes(id) && !(V().hide_prefix || []).some(p => id.startsWith(p))).map(id => ({id, topic: receipts[id].topic, title: receipts[id].title, receiptOnly: true}));
     const rows = [...top, ...done];
     const left = rows.filter(c => !c.receiptOnly && !isDone(c)).length;
-    const d = h("span","doc"); d.append("Gracious Grounds"); if (V().for) d.append(" · ", h("b", null, "for " + V().for));
+    const d = h("span","doc"); d.append(config.site); if (V().for) d.append(" · ", h("b", null, "for " + V().for));
     app.appendChild(strip(d));
     const head = h("header","roof-head");
-    head.appendChild(h("h1", null, left ? NUM[left] + " waiting on you" : "Nothing waiting on you"));
-    head.appendChild(h("p", null, left ? "Open one. The answer is one tap; everything behind it is there if you want it." : (V().owner === "us" ? "We have" : V().owner + " has") + " every answer. Thanks."));
+    head.appendChild(h("h1", null, left ? (V().headline || NUM[left] + " " + (V().waiting || "waiting on you")) : (V().done || "Nothing waiting on you")));
+    head.appendChild(h("p", null, left ? (V().lead || "Open one. The answer is one tap; everything behind it is there if you want it.") : (V().owner === "us" ? "We have" : V().owner + " has") + " every answer. Thanks."));
     app.appendChild(head);
+    const st = intro.length ? intro : (cards.find(c => c.stands) || {}).stands;
+    if (st && st.length){ const box = h("section","stands"); box.appendChild(h("div","doc","Where this stands")); const ol = h("ol"); st.forEach(x => ol.appendChild(h("li", null, x))); box.appendChild(ol); app.appendChild(box); }
+    tools(app);
     const S = scen(), day = S && future && S.days.find(d => d.key === future);
     const fmap = {}; if (day) S.matters.forEach(m => { if (m.id) fmap[m.id] = m[day.key]; });
     if (day){
@@ -338,11 +381,58 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
       if (day && fmap[c.id]){ const f = h("span","fl", S.states[fmap[c.id].state] + " · " + day.label); r.querySelector(".t").appendChild(f); }
       const side = h("span","side");
       if (fin && a) side.appendChild(h("span","chip", a.label + (a2 ? " · " + a2.label : "")));
+      else if (c.members && c.members.some(m => receipts[m])) side.appendChild(h("span","fig", c.members.filter(m => receipts[m]).length + " of " + c.members.length + " done"));
       else if (c.figure) side.appendChild(h("span","fig", c.figure.big));
       side.appendChild(h("i","chev")); r.appendChild(side); log.appendChild(r);
     }
     app.appendChild(log);
-    app.appendChild(h("p","roof-foot","Your answers go straight to " + V().owner + ". Nothing goes out to anyone else from here."));
+    app.appendChild(h("p","roof-foot", shared() ? "Your answers show to the others on this page and to " + V().owner + ". Nothing goes out to anyone else from here." : "Your answers go straight to " + V().owner + ". Nothing goes out to anyone else from here."));
+  }
+
+  // Page-level taps: the one-page sheet (print it or show it on the phone), and "call me instead".
+  function tools(app){
+    const sh = V().sheet, cl = V().call; if (!sh && !cl) return;
+    const t = h("div","tools");
+    if (sh){ const b = h("button", null, sh.label || "Just the sheet"); b.type = "button";
+      b.addEventListener("click", () => { b.textContent = "Opening…"; paper(sh.card, sh.paper).then(u => { b.textContent = sh.label || "Just the sheet"; view(u, sh.label || "The sheet"); })
+        .catch(() => { b.textContent = "Couldn't open it. Tap again."; }); }); t.appendChild(b); }
+    if (cl){ const r = state(cl.card);
+      if (r) t.appendChild(h("p","called", r.pending ? "Call me: goes in a few seconds. Undo stops it." : "You asked for a call · " + when(r.at) + ". " + V().owner + " will call you."));
+      else { const b = h("button", null, cl.label || "Call me instead"); b.type = "button"; b.addEventListener("click", () => hold(cl.card, "call_me", cl.label || "Call me instead")); t.appendChild(b); } }
+    app.appendChild(t);
+  }
+  // The members of a grouped card, each with its own one-tap answer.
+  function members(c){
+    const g = h("section","grp");
+    c.members.forEach(id => {
+      const m = card(id), r = state(id);
+      const box = h("div","mem" + (r && !r.pending ? " done" : ""));
+      const title = (m && m.title) || (receipts[id] && receipts[id].title) || id;
+      box.appendChild(h("h2", null, title));
+      if (m) (m.facts || []).forEach(t => box.appendChild(h("p","sub", t)));
+      if (m && !(r && !r.pending)) box.appendChild(choices(m, r && r.choice, !!(r && r.sending)));
+      else if (r) box.appendChild(h("p","got", r.label + " · " + when(r.at)));
+      g.appendChild(box);
+    });
+    if (c.more){
+      const det = h("details","more"), sm = h("summary"); sm.append(h("span", null, c.more.title), h("i")); det.appendChild(sm);
+      const body = h("div","lb"); body.appendChild(h("p","sub", c.more.note));
+      const grid = h("div","chips");
+      c.more.ids.forEach(id => { const m = card(id), r = state(id); const title = (m && m.title) || (receipts[id] && receipts[id].title) || id;
+        const b = h("button","chipb" + (r ? " picked" + (r.pending ? " pending" : "") : "")); b.type = "button";
+        b.append(h("b", null, (r && !r.pending ? "✓ " : "") + title), h("small", null, m && m.facts ? m.facts[0] : ""));
+        if (r && !r.pending) b.disabled = true; else if (m) b.addEventListener("click", () => hold(id, "show", "Show him"));
+        grid.appendChild(b); });
+      body.appendChild(grid); det.appendChild(body); g.appendChild(det);
+    }
+    return g;
+  }
+  function pics(c){
+    const g = h("div","pics");
+    c.pics.forEach(p => { const f = h("figure"), ph = h("div","ph","Opening…"); f.append(ph, h("figcaption", null, p.title)); let url = null;
+      paper(c.id, p.id).then(u => { url = u; const im = h("img"); im.src = u; im.alt = p.title; ph.replaceWith(im); }).catch(() => { ph.textContent = "Couldn't open it."; });
+      f.addEventListener("click", () => { if (url) view(url, p.title); }); g.appendChild(f); });
+    return g;
   }
 
   // ---------- one matter ----------
@@ -364,8 +454,8 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
     d.append(s, b); return d;
   }
   // ---------- his own words: typed or dictated, stored with the matter, staged for the owner ----------
-  function own(id){
-    const box = h("section","own"); box.appendChild(h("div","doc","In your own words"));
+  function own(id, c){
+    const box = h("section","own"); box.appendChild(h("div","doc", (c && c.own_title) || "In your own words"));
     const said = notes[id] || [];
     if (said.length){ const w = h("div","said");
       said.forEach(n => { const e = h("div","you"); const who = h("div","who"); who.append(h("b", null, "You wrote"), h("span","doc", when(n.at))); e.append(who, h("q", null, n.body)); w.appendChild(e); });
@@ -373,9 +463,9 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
     box.appendChild(h("p","talk","Tap the box, then the microphone on your keyboard, and just talk."));
     const t = h("textarea"); t.maxLength = 2000; t.rows = 4; t.value = draft(id);
     t.setAttribute("autocapitalize", "sentences"); t.setAttribute("autocorrect", "on"); t.spellcheck = true; t.setAttribute("inputmode", "text");
-    t.placeholder = said.length ? "Anything else on this?" : "What you're thinking, or what you're not seeing.";
+    t.placeholder = said.length ? "Anything else on this?" : ((c && c.own_placeholder) || "What you're thinking, or what you're not seeing.");
     t.setAttribute("aria-label", "In your own words");
-    const row = h("div","row2"), hint = h("span", null, "Goes to " + V().owner + " with this matter. Nothing goes to anyone else."), b = h("button", null, noting[id] ? "Sending…" : "Send");
+    const row = h("div","row2"), hint = h("span", null, shared() ? "Shows to the others on this page and to " + V().owner + ". Nobody else." : "Goes to " + V().owner + " with this matter. Nothing goes to anyone else."), b = h("button", null, noting[id] ? "Sending…" : "Send");
     b.type = "button"; b.disabled = !!noting[id] || !t.value.trim();
     t.addEventListener("input", () => { keepDraft(id, t.value); b.disabled = !!noting[id] || !t.value.trim(); });
     b.addEventListener("click", () => sendNote(id, t.value));
@@ -389,6 +479,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
     try {
       const r = await rpc("quiet_portal_note", {p_card_id: id, p_body: body}, true);
       (notes[id] = notes[id] || []).push({body: r.body, at: r.received_at}); keepDraft(id, "");
+      if (shared()) { try { take(await rpc("quiet_portal_read", {})); } catch (e3) {} }
       say("Sent to " + V().owner + " · " + when(r.received_at));
     } catch (e) {
       if (e.message === "Link unavailable") { delete noting[id]; forget(); return invite("This link isn't working any more. Ask for a new one."); }
@@ -421,10 +512,19 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
     box.appendChild(h("p","read", S.read));
     return box;
   }
+  // Answers and notes of the people who share this page (a "room"); shown only when the page has one.
+  function roomBox(app, id){
+    if (!shared()) return;
+    const mine = room.filter(r => r.card_id === id);
+    const rb = h("section","room"); rb.appendChild(h("div","doc","Where each of you stands"));
+    if (!mine.length) rb.appendChild(h("p", null, "No one has answered yet."));
+    mine.forEach(r => { const p = h("p"); p.append(h("b", null, (r.self ? "You" : r.who) + (r.kind === "note" ? " wrote: " : ": ")), r.body + " ", h("span", null, when(r.at))); rb.appendChild(p); });
+    app.appendChild(rb);
+  }
   function matter(app, c, id){
-    const left = cards.filter(x => (!x.after) && !isDone(x) && x.id !== id).length;
+    const left = cards.filter(own_row).filter(x => (!x.after) && !isDone(x) && x.id !== id).length;
     const back = h("a", null, left ? "‹ " + left + " more" : "‹ All"); back.href = linkTo("");
-    app.appendChild(strip(h("span","doc","Gracious Grounds"), back));
+    app.appendChild(strip(h("span","doc",config.site), back));
     const a = state(id);
     if (!c){
       // Answered earlier: only the receipt is kept for this link.
@@ -434,7 +534,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
       if (r){ const st = h("div","stamp"); st.style.position = "relative"; st.style.margin = "18px 20px 22px"; st.style.display = "inline-block";
         st.append(h("b", null, r.label), h("span", null, (V().initials ? V().initials + " · " : "") + when(r.at))); slip.appendChild(st); }
       slip.appendChild(h("p","note","This answer is recorded. To change it, text " + V().owner + "."));
-      slip.lastChild.style.marginBottom = "20px"; app.appendChild(slip); app.appendChild(own(id)); return;
+      slip.lastChild.style.marginBottom = "20px"; app.appendChild(slip); roomBox(app, id); app.appendChild(own(id)); return;
     }
     const k = child(c), a2 = k && state(k.id), locked = !!(a && (!a.pending || a.sending));
     const slip = h("article","slip"); let st = null;
@@ -451,13 +551,23 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
       slip.appendChild(f);
     } else if (st) slip.appendChild(st);
     const ul = h("ul","facts"); (c.facts || []).forEach(t => { const li = h("li"); li.appendChild(marked(t, c.mark)); ul.appendChild(li); }); slip.appendChild(ul);
+    if (c.stops){ const ol = h("ol","stops"); c.stops.forEach(x => { const li = h("li"); li.append(h("b", null, x.where), x.what || ""); ol.appendChild(li); }); slip.appendChild(ol); }
+    if (c.pics) slip.appendChild(pics(c));
     if (c.scenario) slip.appendChild(futures(c));
+    if (c.options){ const o = h("section","opts");
+      c.options.forEach(x => { const b = h("div","opt2"); b.appendChild(h("b", null, x.name)); const dl = h("dl");
+        (x.rows || [["Cost", x.cost], ["Who does it", x.who], ["How long", x.time], ["Spectrum", x.spectrum], [x.cost || x.who ? "Risk" : "Why not", x.risk], ["Makes it final", x.final]])
+          .forEach(([k, v]) => { if (v) dl.append(h("dt", null, k), h("dd", null, v)); });
+        b.appendChild(dl); o.appendChild(b); });
+      slip.appendChild(o); }
     slip.appendChild(h("p","ask", c.question || ""));
-    slip.appendChild(choices(c, a && a.choice, locked));
+    if (c.members) slip.appendChild(members(c));
+    else slip.appendChild(choices(c, a && a.choice, locked));
     if (k && a && !a.pending && !QUIETKEYS.includes(a.choice)){
       const t = h("div","then"); t.appendChild(h("p","ask", k.question || k.title)); t.appendChild(choices(k, a2 && a2.choice, !!(a2 && (!a2.pending || a2.sending)))); slip.appendChild(t);
     }
-    if (!locked){
+    if (c.members){}
+    else if (!locked){
       const q = h("div","quiet"); const quiet = c.choices.find(ch => ch.quiet);
       if (quiet){ const hb = h("button", null, quiet.label); hb.type = "button"; hb.addEventListener("click", () => hold(c.id, quiet.key, quiet.label)); q.append(hb, h("span", null, "|")); }
       const cb = h("button", null, "Call me"); cb.type = "button"; cb.addEventListener("click", () => hold(c.id, "call_me", "Call me")); q.append(cb); slip.appendChild(q);
@@ -471,7 +581,8 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
       slip.appendChild(m);
     }
     app.appendChild(slip);
-    app.appendChild(own(id));
+    roomBox(app, id);
+    app.appendChild(own(id, c));
     const layers = h("section","layers"); layers.appendChild(h("div","doc","Behind it, if you want it"));
     const idx = h("div","index");
     if (L.history) idx.appendChild(layer("How we got here", L.history.length, b => { const dl = h("dl","hist");
@@ -503,7 +614,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
         const u = h("ul"); s.forEach(x => u.appendChild(h("li", null, x))); body.appendChild(u); row.append(h("span","k", o.k), body); n.appendChild(row); });
       b.appendChild(n); }));
     if (idx.childElementCount){ layers.appendChild(idx); app.appendChild(layers); }
-    app.appendChild(h("p","foot","Your answer goes straight to " + V().owner + ". Nothing goes out to anyone else from here."));
+    app.appendChild(h("p","foot", shared() ? "Your answer shows to the others on this page and to " + V().owner + ". Nothing goes out to anyone else from here." : "Your answer goes straight to " + V().owner + ". Nothing goes out to anyone else from here."));
   }
   const papers = {};
   function paper(cardId, paperId){
@@ -519,6 +630,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
 
   function render(){
     const app = document.getElementById("app"), y = scrollY;
+    document.body.classList.toggle("big", !!V().big);
     const ta = document.activeElement && document.activeElement.tagName === "TEXTAREA" ? document.activeElement.selectionStart : null;
     const open = [...document.querySelectorAll("details")].map(d => d.open);
     app.textContent = "";
@@ -530,7 +642,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
   }
   function invite(msg){
     const app = document.getElementById("app"); app.textContent = "";
-    const d = h("span","doc"); d.append("Gracious Grounds"); app.appendChild(strip(d));
+    const d = h("span","doc"); d.append(config.site); app.appendChild(strip(d));
     const box = h("div","invite"); box.append(h("h1", null, "Your private page"), h("p", null, msg)); app.appendChild(box);
   }
 
@@ -541,8 +653,9 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
     if (pending){
       if (pending.cardId === cardId && pending.key === key) return;   // a repeat tap changes nothing
       clearTimeout(pending.timer);                                     // a new tap replaces the draft; it never sends it
-      if (pending.cardId !== cardId) say("Your tap on the other matter was not sent.");
-      pending = null;
+      const pc = card(pending.cardId), nc = card(cardId);
+      if (pending.cardId !== cardId && pc && nc && pc.group && pc.group === nc.group) { const p0 = pending; pending = null; send(p0); }  // a list: each tap stands
+      else { if (pending.cardId !== cardId) say("Your tap on the other matter was not sent."); pending = null; }
     }
     pending = {cardId, key, label, timer: setTimeout(commit, 6000)};
     umsg.textContent = ""; umsg.append(h("b", null, label), "Goes to " + V().owner + " in a few seconds");
@@ -572,6 +685,7 @@ window.PORTAL_CONFIG = {apiBase: "https://ahpzkpglhrrhpwzvinkr.supabase.co/rest/
       const r = await rpc("quiet_portal_answer", {p_card_id: p.cardId, p_choice: p.key}, true);
       delete sending[p.cardId];
       receipts[p.cardId] = {choice: r.choice, label: r.choice_label, at: r.received_at, title: r.title, topic: r.topic};
+      if (shared()) { try { take(await rpc("quiet_portal_read", {})); } catch (e3) {} }  // the room box shows the new answer at once
       const parent = card(p.cardId) && card(p.cardId).after ? card(card(p.cardId).after) : card(p.cardId);
       fresh = parent && isDone(parent) ? parent.id : null;
       if (navigator.vibrate) { try { navigator.vibrate(12); } catch (e) {} }
